@@ -1,0 +1,62 @@
+/* Configurações Gerais */
+body {
+    background-color: #0d1117; /* Fundo escuro estilo GitHub */
+    color: #c9d1d9; /* Texto cinza claro */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    justify-content: center;
+    padding: 50px;
+}
+
+/* Contentor Principal */
+.container {
+    max-width: 700px;
+    background-color: #161b22;
+    border: 1px solid #30363d;
+    border-radius: 15px;
+    padding: 30px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+}
+
+/* Títulos */
+h1 {
+    color: #58a6ff; /* Azul tech */
+    text-align: center;
+    border-bottom: 2px solid #238636; /* Verde Palmeiras */
+    padding-bottom: 15px;
+}
+
+/* Imagem de Perfil */
+img {
+    display: block;
+    margin: 20px auto;
+    border-radius: 50%; /* Deixa a foto redonda */
+    border: 3px solid #238636;
+    transition: transform 0.3s;
+}
+
+img:hover {
+    transform: scale(1.05); /* Efeito de zoom ao passar o rato */
+}
+
+/* Texto de Bio */
+p {
+    line-height: 1.8;
+    font-size: 1.1em;
+}
+
+/* Estilo do Link (Botão) */
+a {
+    display: inline-block;
+    background-color: #238636;
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+a:hover {
+    background-color: #2ea043;
+}
